@@ -1,23 +1,31 @@
 {
     "name": "@lonewolfyx/tsconfig",
-    "version": "0.0.5",
+    "version": "0.0.6",
     "description": "lonewolfyx's ts config preset",
-    "main": "tsconfig.json",
+    "author": "lonewolfyx",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/lonewolfyx/tsconfig.git"
+    },
     "keywords": [
         "typescript",
         "tsconfig"
     ],
-    "author": "lonewolfyx",
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/lonewolfyx/tsconfig.git"
+    "main": "tsconfig.json",
+    "scripts": {
+        "lint": "eslint",
+        "lint:fix": "eslint --fix"
     },
     "publishConfig": {
         "registry": "https://registry.npmjs.org",
         "access": "public"
     },
-    "license": "MIT",
     "peerDependencies": {
         "typescript": "^5.8.2"
+    },
+    "devDependencies": {
+        "@antfu/eslint-config": "^5.2.1",
+        "eslint": "^9.34.0"
     }
 }
